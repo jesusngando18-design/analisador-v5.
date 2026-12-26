@@ -1,1 +1,1 @@
-# analisador-v5.
+main.py# analisador-v5.
